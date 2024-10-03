@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td valign="top">How do I get a programming cable for the NV10USB+?</td>
-    <td valign="top">Reach out to sales at <a href="https://www.innovative-technology.com">Innovative Technology</a> (not available online).</td>
+    <td valign="top">Reach out to sales at <a href="https://www.innovative-technology.com">Innovative Technology</a> (not available online). For some unknown reason, we still needed to purchase a cross-over cable (a <a href="https://www.amazon.co.uk/Sourcingmap%C2%AE-2-54mm-16-Pin-Female-Connector/dp/B00Y20XY2U/">16-pin [8 x 2 row] 2.54-pitch female-to-female ribbon</a>) despite being sent a whole bunch of unneeded cables.</td>
   </tr>
 
 </table>
